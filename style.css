@@ -1,0 +1,25 @@
+*{
+    border-radius: 8px;
+}
+.cartao {
+    color: white;
+    background-color: black;
+    margin-bottom: 10px;
+    border: 10px;
+    padding: 5px;
+    width: 75%;
+    border-style: double;
+    
+
+}
+span {
+    color: yellow;
+}
+
+h1 {
+    text-align: center;
+}
+button{
+    background-color: yellow;
+    padding: 8px;
+}
